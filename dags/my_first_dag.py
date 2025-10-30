@@ -5,7 +5,7 @@ from datetime import datetime
 
 # Define a Python function to be called by PythonOperator
 def my_python_function():
-    print("Hello from the Python function!")
+    print("Hello from the Python function in airflow!")
 
 with DAG(
     dag_id='my_first_airflow_dag',
